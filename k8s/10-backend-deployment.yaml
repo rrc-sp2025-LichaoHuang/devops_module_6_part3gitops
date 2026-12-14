@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/rrc-sp2025-lichaohuang/devops_module_6_part3-backend:237384163ea5dacc8e485af120a53706f10e2353
+          image: ghcr.io/rrc-sp2025-lichaohuang/devops_module_6_part3-backend:37d23b84c8d64841faac165462355d6e7463d57f
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
